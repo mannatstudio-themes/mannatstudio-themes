@@ -17,11 +17,11 @@ We create high-quality digital products focused on clean code, responsive design
 
 ### 🌟 Featured Products
 
-- Gladia – Single Property Real Estate HTML Template
-- Pet Hund – Animals Shop & Veterinary WordPress Theme
-- Logzee – Logistics & Transportation Template
-- Gracious – Charity & Donation HTML Template
-- Plomberie – Plumber & Repair Services Template
+- [Gladia – Single Property Real Estate HTML Template](https://mannatstudio.com/product/gladia-single-property-real-estate-html-template/)
+- [Pet Hund – Animals Shop & Veterinary WordPress Theme](https://mannatstudio.com/product/pet-hund-animals-shop-veterinary-wordpress-theme/)
+- [Logzee – Logistics & Transportation Template](https://mannatstudio.com/product/logzee-logistics-transportation-html-template/)
+- [Gracious – Charity & Donation HTML Template](https://mannatstudio.com/product/gracious-charity-donation-html-template/)
+- [Plomberie – Plumber & Repair Services Template](https://mannatstudio.com/product/plomberie-plumber-repair-services-html-template/)
 
 ### 💻 What We Build
 
